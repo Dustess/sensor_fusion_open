@@ -1,0 +1,11 @@
+{
+  "camera_matrix": [
+    [721.5377, 0.0, 609.5593],
+    [0.0, 721.5377, 172.854],
+    [0.0, 0.0, 1.0]
+  ],
+  "distortion": [0.0, 0.0, 0.0, 0.0, 0.0],
+  "image_size_wh": [1242, 375],
+  "calibration_source": "KITTI calib_cam_to_cam.txt: P_rect_00 and S_rect_00",
+  "image_type": "rectified camera_00"
+}

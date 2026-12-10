@@ -1,0 +1,21 @@
+# VS Code / IDE
+.vscode/
+.agent-cache/
+**/.vs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 构建产物
+build/
+devel/
+install/
+*.o
+*.so
+
+# 系统/临时文件
+.DS_Store
+Thumbs.db
+*.log
