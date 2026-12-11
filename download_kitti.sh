@@ -6,7 +6,7 @@ BASE_URL="https://s3.eu-central-1.amazonaws.com/avg-kitti/raw_data"
 
 # 常用序列列表
 SEQUENCES=(
-    "2011_09_26_drive_0020"
+    "2011_09_26_drive_0015"
 
 )
 

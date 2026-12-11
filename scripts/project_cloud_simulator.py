@@ -77,7 +77,7 @@ class ProjectBboxNode:
         self.max_depth_m = float(rospy.get_param("~max_depth_m", 20.0))##去除很远和很近的点
         self.point_radius_px = max(1, int(rospy.get_param("~point_radius_px", 2)))
         self.yolo_model_path = os.path.expanduser(
-            rospy.get_param("~yolo_model_path", os.environ.get("YOLO_MODEL_PATH", "/home/robot/auto/yolov8n.pt"))
+            rospy.get_param("~yolo_model_path", os.environ.get("YOLO_MODEL_PATH", "/home/noct/auto/yolov8n.pt"))
         )
         self.yolo_image_size = int(rospy.get_param("~yolo_image_size", 640))
         self.yolo_confidence = float(rospy.get_param("~yolo_confidence", 0.25))
